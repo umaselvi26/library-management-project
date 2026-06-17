@@ -1,0 +1,62 @@
+book_id,title,author,category,status,isbn,total_copies,available_copies,shelf_location,added_date
+1,Steve Jobs,Walter Issacson,Biography,issued,978-3746317213,5,0,Shelf-7,2022-08-10
+2,Discovery of India,Jawaharlal Nehru,History,issued,978-9697354961,3,0,Shelf-8,2025-05-08
+3,My Experiments with Truth,Mahatma Gandhi,Autobiography,issued,978-2181241943,5,0,Shelf-8,2023-03-03
+4,Object Oriented Programming with C++,E Balagurusamy,Education,issued,978-1958682846,2,0,Shelf-4,2021-12-08
+5,Thinking with type,Ellen Lupton,Arts,issued,978-4163119785,4,0,Shelf-7,2022-04-18
+6,The Photographer's,Lindsay Adler,Photography,issued,978-9963334018,3,0,Shelf-1,2023-03-15
+7,Think and Grow,Napoleon Hill,Economics,issued,978-2812140441,2,0,Shelf-3,2023-11-24
+8,The Fifth Discipline : The Art,Peter M.Senge,Management,issued,978-1127978094,4,0,Shelf-7,2022-06-16
+9,A Theory of Justice,John Rawls,Law,issued,978-1939042955,3,0,Shelf-1,2023-12-31
+10,Eat to Live,Joel Fuhrman,Health,issued,978-9703905715,3,0,Shelf-7,2023-06-18
+11,City of Heavenly Fire,Cassandra Clare,Fiction,available,978-7635473142,4,2,Shelf-5,2021-09-12
+12,Da Vinci Code,Dan Brown,Fiction,available,978-6241752544,3,2,Shelf-8,2024-02-11
+13,War and Peace,Leo Tolstoy,Philosophical fiction,issued,978-7825844140,2,0,Shelf-5,2022-10-28
+14,Python For All,John Shovic,Education,available,978-4460967357,4,4,Shelf-7,2023-07-19
+15,Automate The Boring Stuff With Python,Al Sweigart,Education,available,978-8293453178,5,2,Shelf-9,2021-12-21
+16,Wings Of Fire,APJ Abdul Kalam,Autobiography,available,978-6756332150,2,1,Shelf-8,2023-11-15
+17,Ikigai,Hector Garcia,Personal Development,available,978-1667779376,2,1,Shelf-3,2022-01-31
+18,Who Will Cry When You Will Die,Robin Sharma,Personal Development,available,978-2445662585,4,4,Shelf-4,2024-11-28
+19,Rich Dad Poor Dad,Robert T. Kiyosaki,Business,available,978-5693307665,4,3,Shelf-5,2024-12-20
+20,Immortals of Meluha,Amish Tirpathi,High Fantasy,available,978-5710360983,3,2,Shelf-4,2022-03-27
+21,A Brief History Of Time,Stephen Hawking,SPACE,issued,978-8934927891,2,0,Shelf-1,2024-04-22
+22,I Know Why The Cage Bird Sings,Maya Anguelo,Story,available,978-7887950851,3,2,Shelf-10,2023-02-27
+23,Lord Of Files,William Golding,Fiction,issued,978-4466589567,2,0,Shelf-9,2024-09-21
+24,Loara Dune,R. D Blackmore,Fiction,issued,978-8429141456,2,0,Shelf-1,2024-04-06
+25,Jamacia Inn,Daphne,Fiction,issued,978-3303082117,5,0,Shelf-6,2024-09-03
+26,Kidnapped,Robert Louis,Fiction,available,978-2625792787,2,2,Shelf-1,2023-06-07
+27,Treasure Island,Robert Louis,Fiction,available,978-7665963761,3,3,Shelf-1,2023-09-09
+28,The Call Of Wild,Jack London,Fiction,available,978-8995970241,3,1,Shelf-10,2024-12-03
+29,Charlottes Web,E. B White,Fiction,available,978-3479708607,5,1,Shelf-8,2023-09-23
+30,The Wind In Willows,Kenneth Grahame,Fiction,available,978-4026113008,3,1,Shelf-9,2022-09-30
+31,Being and Time,Martin Heldegger,Philosophy,available,978-9786748825,4,4,Shelf-9,2024-05-31
+32,The Republic,Rocha Pereia,Philosophy,issued,978-5728765136,5,0,Shelf-3,2021-10-09
+33,Critique For Pure Reason,Paul Guyer,Philosophy,available,978-6488854841,3,3,Shelf-1,2023-02-06
+34,The Prince,Rufus Godwin,Philosophy,available,978-2566942273,3,2,Shelf-9,2022-02-05
+35,Ethics,Stuart Hampshire,Philosophy,available,978-6884882440,4,1,Shelf-2,2024-10-19
+36,Long Walk To Freedom,Nelson Mandela,Autobiography,available,978-3783290795,5,2,Shelf-3,2021-07-31
+37,The Dairy Of Young Girl,Anne Frank,Autobiography,available,978-4131575764,4,2,Shelf-2,2022-09-11
+38,Mark Twain,Mark Twain,Autobiography,available,978-5996775663,5,2,Shelf-10,2022-01-08
+39,Mein Kampf,Adolf Hitler,Autobiography,available,978-6924716023,5,5,Shelf-2,2023-06-06
+40,Freakonomics,Steveb D.Levit,Economics,issued,978-3392080953,2,0,Shelf-4,2022-05-13
+41,Thinking Fast and Slow,Daniel Kahneman,Economics,available,978-8235363119,3,2,Shelf-7,2022-06-21
+42,Tell You About Capitalism,HA-Joon Chang,Economics,available,978-4332894265,3,1,Shelf-2,2024-11-14
+43,Animal Spirits,Akerlof and Shiller,Economics,available,978-6649827836,2,2,Shelf-10,2024-03-28
+44,The Black Swan,Nassim Nicholas Taleb,Economics,issued,978-2149938334,4,0,Shelf-4,2024-12-21
+45,1984,George Orwell,Story,available,978-2351531223,2,1,Shelf-10,2021-11-02
+46,The Lord Of Wings ,J.R.R.Tolken,Story,issued,978-8110054933,3,0,Shelf-10,2021-08-17
+47,Kite Runner,Khaled Hosseini,Story,available,978-2970753705,3,2,Shelf-1,2024-11-06
+48,Harry Potter,J.K.Rowling,Story,available,978-2137651678,2,2,Shelf-10,2022-07-29
+49,The Book Theif,Markus Zusak,Story,available,978-7805745017,2,1,Shelf-2,2024-03-11
+50,History Of 20th Century,Martin Gilbert,History,available,978-7010379415,2,1,Shelf-7,2023-04-10
+51,"Guns,Germs,and Steel",Jared Daimond,History,issued,978-5284391408,3,0,Shelf-10,2021-12-31
+52,A World lit Only by Fire,William Manchestar,History,issued,978-7483366056,2,0,Shelf-10,2022-09-23
+53,The Crusades ,Thomas Asbridge,History,available,978-1470939445,2,2,Shelf-9,2021-08-11
+54,Over The Edge Of The World,Laurence,History,available,978-3694860228,4,1,Shelf-6,2023-11-30
+55,A Beautiful Mind ,Sylvia Nasar,Biography,available,978-5567816720,2,1,Shelf-5,2023-07-25
+56,The Enigma,Andrew Hodges,Biography,available,978-9573276057,3,3,Shelf-4,2023-10-12
+57,Alexander Hamilton,Ron Chernow,Biography,available,978-7567496105,4,1,Shelf-6,2022-07-12
+58,Barracoon,Zora Neale Hurston,Biography,available,978-9639245200,5,1,Shelf-4,2021-08-23
+59,CHURCHILL : A Life,MArtin Glibert,Biography,available,978-4095476665,3,1,Shelf-5,2023-11-10
+60,A Tale of Two Cities,Charles Dickens,Historical novel,issued,978-8047877267,3,0,Shelf-7,2023-11-10
+61,Les Misérables,Victor Hugo,Historical fiction,available,978-5774080233,5,2,Shelf-3,2023-02-03

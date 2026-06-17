@@ -1,0 +1,51 @@
+member_id,name,email,phone,address,gender,membership_type,join_date,expiry_date
+1,Odika Sarraf,ssundaram@example.net,0586619459,"H.No. 764, Sekhon Ganj, Mau-691279",Female,Staff,2026-01-21,2027-01-21
+2,Luke Bandi,shivansh82@example.com,1582657436,"H.No. 68, Shankar Zila, Buxar 043366",Female,Student,2023-08-22,2024-08-21
+3,Tanvi Varma,dkant@example.com,0017851733,"108, Gola Marg, Kottayam-911366",Male,Staff,2026-03-09,2027-03-09
+4,Yutika Wali,pmittal@example.net,+914666990,"H.No. 96, Bath Path, Ghaziabad 288121",Male,Student,2023-07-18,2024-07-17
+5,Bakhshi Pandya,akurian@example.org,8269293672,"448, Chopra Chowk, Miryalaguda-661668",Male,Public,2023-07-21,2024-07-20
+6,Yauvani Koshy,bhavani56@example.net,+910633649,"38/95, Anand Street, Rajpur Sonarpur-680833",Female,Student,2024-09-07,2025-09-07
+7,Ansh Bawa,garabishakha@example.com,0286083803,"H.No. 74, Bumb Path, Gurgaon-672422",Female,Student,2025-12-06,2026-12-06
+8,Sanaya Kala,zaid79@example.net,+910855314,"617, Sharaf Circle, Phagwara-085020",Male,Staff,2025-02-26,2026-02-26
+9,Krishna Golla,aachalseshadri@example.org,0620120268,"27/772, Ahluwalia Street, Anantapur 165985",Female,Student,2024-04-21,2025-04-21
+10,Ekalinga Bava,tdewan@example.net,0026403788,"H.No. 338, Bahl Chowk, Latur-539888",Female,Public,2024-08-23,2025-08-23
+11,Sarthak Devi,zmalhotra@example.com,0132680691,"H.No. 04, Verma Path, Ramagundam 900651",Female,Public,2024-12-21,2025-12-21
+12,Viraj Vora,hemanginikhalsa@example.net,0380280407,"H.No. 310, Upadhyay Road, Berhampur 780376",Male,Public,2024-07-23,2025-07-23
+13,Wazir Nagarajan,advik05@example.org,0691757692,"22/06, Bhalla Road, Kottayam 561205",Female,Public,2023-11-05,2024-11-04
+14,Krish Vala,kalpit10@example.org,+914853482,"28, Mandal Chowk, Tadepalligudem 166479",Male,Student,2026-05-21,2027-05-21
+15,Anika Morar,dsagar@example.com,8845653223,"23/40, Ray Path, Jorhat-727016",Female,Student,2024-06-19,2025-06-19
+16,Anmol Grover,nathan76@example.net,+911645158,"88/960, Dora Road, Panihati 641873",Male,Public,2024-03-08,2025-03-08
+17,Zehaan Iyer,ypatel@example.org,+912980555,"232, Goyal Circle, Tinsukia 244795",Male,Staff,2025-12-14,2026-12-14
+18,Chaman Bora,virkjairaj@example.com,0350302612,"513, Basu Nagar, Aligarh-532937",Female,Public,2023-12-19,2024-12-18
+19,Timothy Pall,ukulkarni@example.net,+913065011,"68/84, Dara Ganj, Asansol-266400",Male,Public,2023-08-22,2024-08-21
+20,Tristan Sangha,guneet58@example.org,3386761762,"915, Sastry Street, Kakinada-639546",Female,Student,2026-01-14,2027-01-14
+21,Qasim Hari,latashravya@example.com,0482617808,"H.No. 884, Pathak Chowk, Karawal Nagar-965907",Female,Public,2025-05-30,2026-05-30
+22,Lavanya Barad,mlanka@example.net,+911059044,"H.No. 55, Muni Marg, Shimoga-284770",Female,Staff,2023-12-03,2024-12-02
+23,Ryan Trivedi,neelprabhakar@example.net,0360985523,"16/41, Chaudhary Ganj, Barasat 563872",Male,Student,2024-07-01,2025-07-01
+24,Gabriel Biswas,gauri76@example.net,0497426138,"74/79, Bala Chowk, Guntur-645272",Female,Staff,2026-05-01,2027-05-01
+25,Amara Garde,zashil26@example.org,+915710388,"19/946, Rau Ganj, Kurnool-867199",Male,Student,2025-02-25,2026-02-25
+26,Priya Karan,logan46@example.net,+917200493,"H.No. 58, Chanda Nagar, Korba-380832",Female,Student,2023-12-28,2024-12-27
+27,Praneel Chakraborty,dalalfiyaz@example.com,3001132681,"H.No. 266, Borra Road, Nellore 073368",Female,Student,2024-12-04,2025-12-04
+28,Abdul Thaker,avni97@example.net,+914312611,"397, Savant Chowk, Ramgarh-294743",Female,Public,2024-02-18,2025-02-17
+29,Arin Walla,logan26@example.net,5760514985,"44, Modi Nagar, Kanpur 034550",Female,Public,2026-06-09,2027-06-09
+30,Luke Mittal,ygrewal@example.org,0573729206,"26/24, Khosla Marg, New Delhi 422794",Male,Student,2026-01-24,2027-01-24
+31,Manbir Balasubramanian,graval@example.org,0985368812,"162, Ramaswamy Marg, Dindigul-210346",Male,Public,2026-04-08,2027-04-08
+32,Madhav Mittal,chandresh55@example.com,0960717263,"755, Roy Zila, Sambalpur 720950",Male,Public,2026-02-19,2027-02-19
+33,Nikita Bahl,hredhaan24@example.com,0375640276,"36/34, Koshy Nagar, Secunderabad 429984",Male,Staff,2023-12-10,2024-12-09
+34,Harshil Sidhu,lalabhavani@example.com,+917020406,"99/719, Bandi Marg, Hapur 496172",Male,Staff,2025-06-26,2026-06-26
+35,Pahal Dugar,maanasoommen@example.com,0174533067,"74/233, Gara Chowk, Khammam-092204",Male,Student,2023-06-15,2024-06-14
+36,Sai Pandey,olad@example.com,9878876910,"571, Sami Street, Ahmedabad 167415",Female,Staff,2025-07-11,2026-07-11
+37,Nilima Dasgupta,pvarghese@example.com,0118326390,"10, Vaidya Circle, Malda 300042",Male,Staff,2023-09-12,2024-09-11
+38,Balvan Gopal,singhidika@example.com,4571056992,"H.No. 60, Sandal Ganj, Hajipur 730509",Male,Public,2024-10-16,2025-10-16
+39,Sai Nanda,wvasa@example.net,2377416395,"63/543, Gole Street, Jabalpur-800326",Male,Public,2024-07-15,2025-07-15
+40,Charan Rege,kbatta@example.net,1163314837,"16, Zacharia Street, Aurangabad-552532",Male,Staff,2024-05-31,2025-05-31
+41,Yashica Datta,yatanaggarwal@example.net,0258806181,"H.No. 583, Dhaliwal Circle, Pali-489038",Female,Public,2023-08-02,2024-08-01
+42,Vihaan Tella,bhavinitaneja@example.com,1965393964,"H.No. 80, Atwal Nagar, Kharagpur-143648",Male,Student,2025-10-04,2026-10-04
+43,Abeer Kant,akashyap@example.org,0983716756,"H.No. 65, Warrior Chowk, Singrauli 706228",Male,Student,2026-05-15,2027-05-15
+44,Tarak Sathe,abhiramcomar@example.com,+914802451,"044, Lalla, Malda-905221",Female,Student,2025-10-30,2026-10-30
+45,Shravya Wali,prabhakarbarkha@example.com,0377653023,"H.No. 205, Dara Path, Eluru-712062",Male,Public,2026-03-29,2027-03-29
+46,Shravya Ganguly,vidhi67@example.org,7089308318,"32/622, Sane Street, Motihari 657142",Female,Staff,2026-05-01,2027-05-01
+47,Jairaj Chad,mitali90@example.com,8268124618,"61, Majumdar Zila, Tenali 063536",Male,Staff,2025-03-30,2026-03-30
+48,Tarak Lad,dbasak@example.com,0912556293,"155, Hayer Ganj, Yamunanagar 583568",Male,Public,2024-05-27,2025-05-27
+49,Falan Sridhar,chasmumbir@example.com,6799934922,"79/330, Venkataraman Road, Bhopal-795670",Male,Staff,2026-02-08,2027-02-08
+50,Aayush Ravi,ppant@example.com,0975151208,"798, Dara Street, Orai 673062",Male,Staff,2025-12-13,2026-12-13
